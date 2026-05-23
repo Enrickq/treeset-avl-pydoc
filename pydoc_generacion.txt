@@ -1,0 +1,17 @@
+Documentación generada con pydoc.
+
+Comando base utilizado para cada módulo:
+python -m pydoc -w nombre_del_modulo
+
+Módulos principales:
+- treeset
+- treeset_impl
+- treeset_impl.treeset
+- treeset_impl.avl_node
+- treeset_impl.exceptions
+- treeset_impl.traversals
+- treeset_impl.validation
+- test_treeset
+- tests.*
+
+La página index.html se ha preparado manualmente como portada navegable para GitHub Pages.

@@ -1,0 +1,76 @@
+PROMPTS UTILIZADOS DURANTE EL TRABAJO PRÁCTICO 2 - TREESET
+===========================================================
+
+Este fichero resume los apoyos de IA utilizados durante el desarrollo de la práctica. Las respuestas generadas no se copiaron de forma automática: se revisaron, se adaptaron al enunciado, se contrastaron con el temario de árboles y se integraron manualmente en el proyecto.
+
+1. Elección de estructura interna
+---------------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"Tenemos que implementar en Python una versión reducida de TreeSet<E> de Java. El profesor ha mencionado árboles binarios de búsqueda, AVL, rojo-negro y árboles 2-3-4. El enunciado exige coste logarítmico para inserción, extracción y búsqueda. ¿Qué estructura conviene elegir para una práctica académica sólida, defendible y no excesivamente frágil?"
+Uso dado:
+Sirvió para comparar alternativas. La decisión final fue usar un árbol AVL porque garantiza altura logarítmica, se ajusta al temario y resulta más claro de implementar y probar que un rojo-negro completo.
+
+2. Organización inicial del proyecto
+------------------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"Propón una estructura de carpetas para una práctica VPL en Python que implemente TreeSet con pruebas unittest, separando la clase principal, los nodos, recorridos, validación y tests, pero respetando un máximo de 20 ficheros."
+Uso dado:
+Ayudó a ordenar el proyecto en una fachada pública, un paquete treeset_impl y una carpeta tests. La estructura fue adaptada para cumplir el límite de ficheros del VPL.
+
+3. Política de tipos y equivalencia con Collection<? extends E>
+---------------------------------------------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"El enunciado pregunta cómo conseguir en Python que todos los elementos sean de un mismo tipo, qué hacer si se añade otro tipo, qué usar en lugar de Collection<? extends E> y cómo saber si un parámetro es una secuencia. Diseña una política coherente para TreeSet en Python."
+Uso dado:
+Se adoptó una política estricta: el primer elemento fija el tipo exacto del conjunto y los siguientes deben coincidir. Para el constructor y addAll se aceptan iterables, pero se rechazan cadenas, bytes y diccionarios por ambigüedad.
+
+4. Inserción, borrado y reequilibrio AVL
+---------------------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"Ayúdame a revisar una implementación de inserción y borrado en un árbol AVL en Python, separando rotaciones simples y dobles, actualización de alturas y sustitución por sucesor in-order en nodos con dos hijos."
+Uso dado:
+Se utilizó como apoyo de revisión conceptual. La implementación final fue revisada manualmente y se comprobó con pruebas específicas de rotaciones y borrados.
+
+5. Diseño de pruebas unittest
+-----------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"Diseña una batería de pruebas unittest para TreeSet implementado con AVL. Debe cubrir constructor, add, addAll, contains, remove, first, last, lower, floor, ceiling, higher, pollFirst, pollLast, iterator, descendingIterator, clone, tipos, objetos personalizados e invariantes AVL."
+Uso dado:
+Sirvió para proponer una lista amplia de escenarios. Después se organizaron en módulos temáticos y se añadieron helpers para validar orden, altura, balance y tamaño.
+
+6. Mejora de documentación y estilo de código
+---------------------------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"Revisa la documentación de una práctica académica en Python para que los docstrings expliquen bien la intención de cada módulo, clase y método, sin sonar artificial ni excesivamente genérico."
+Uso dado:
+Se mejoraron docstrings y comentarios. La documentación se mantuvo centrada en decisiones reales: uso de AVL, política de tipos, atomicidad de addAll, recorridos iterativos y pruebas de invariantes.
+
+7. Memoria de la práctica
+-------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"A partir de una práctica que implementa TreeSet en Python con AVL y unittest, redacta una memoria académica con objetivo, restricciones, planificación, diseño, API, complejidad, pruebas, problemas encontrados, participación del equipo, uso de IA y fuentes."
+Uso dado:
+Se utilizó como apoyo de redacción. La memoria fue adaptada al proyecto final, al enunciado y a la forma de trabajo del equipo.
+
+8. Portada de la memoria
+------------------------
+Herramienta utilizada: Google Gemini.
+Prompt aproximado:
+"Crear una imagen de portada académica y moderna para una memoria de práctica de Estructuras de Datos sobre TreeSet implementado con árbol AVL. Incluir una representación limpia de un árbol equilibrado, nodos conectados, estilo tecnológico sobrio, fondo claro, aspecto universitario, sin texto añadido."
+Uso dado:
+La imagen se usó únicamente como apoyo visual para la portada de la memoria. No intervino en el código.
+
+9. Revisión final para VPL
+--------------------------
+Herramienta utilizada: ChatGPT.
+Prompt aproximado:
+"Revisa una entrega VPL de TreeSet con límite máximo de 20 ficheros. Comprueba que estén los métodos exigidos, que haya tests con unittest, que no haya carpetas innecesarias, __pycache__, .pyc ni documentación que deba ir en otra actividad."
+Uso dado:
+Ayudó a preparar una versión compacta para VPL, separando el código y las pruebas de la memoria y los diarios, que se entregan en actividades distintas.

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module treeset_impl.treeset</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="treeset_impl.html" class="white">treeset_impl</a>.treeset</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/mnt/data/pydoc_work/treeset_impl/treeset.py">/mnt/data/pydoc_work/treeset_impl/treeset.py</a></td></tr></table>
+    <p><span class="code">Implementación&nbsp;principal&nbsp;de&nbsp;la&nbsp;versión&nbsp;reducida&nbsp;de&nbsp;``<a href="#TreeSet">TreeSet</a>&lt;E&gt;``.<br>
+&nbsp;<br>
+La&nbsp;estructura&nbsp;interna&nbsp;elegida&nbsp;es&nbsp;un&nbsp;árbol&nbsp;AVL.&nbsp;Esta&nbsp;decisión&nbsp;responde&nbsp;de&nbsp;forma<br>
+directa&nbsp;al&nbsp;requisito&nbsp;del&nbsp;enunciado:&nbsp;garantizar&nbsp;coste&nbsp;logarítmico&nbsp;para&nbsp;inserción,<br>
+extracción&nbsp;y&nbsp;búsqueda.&nbsp;La&nbsp;implementación&nbsp;prioriza&nbsp;claridad,&nbsp;estabilidad&nbsp;y&nbsp;una<br>
+organización&nbsp;razonable&nbsp;para&nbsp;una&nbsp;práctica&nbsp;académica&nbsp;cuidada.</span></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="treeset_impl.treeset.html#TreeSet">TreeSet</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="TreeSet">class <strong>TreeSet</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#TreeSet">TreeSet</a>(collection:&nbsp;'Iterable&nbsp;|&nbsp;None'&nbsp;=&nbsp;None)&nbsp;-&amp;gt;&nbsp;'None'<br>
+&nbsp;<br>
+Versión&nbsp;reducida&nbsp;de&nbsp;``<a href="#TreeSet">TreeSet</a>&lt;E&gt;``&nbsp;implementada&nbsp;sobre&nbsp;AVL.<br>
+&nbsp;<br>
+Política&nbsp;de&nbsp;tipos&nbsp;adoptada:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;un&nbsp;árbol&nbsp;vacío&nbsp;todavía&nbsp;no&nbsp;tiene&nbsp;tipo&nbsp;fijado;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;el&nbsp;primer&nbsp;elemento&nbsp;insertado&nbsp;fija&nbsp;el&nbsp;tipo&nbsp;del&nbsp;conjunto;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;a&nbsp;partir&nbsp;de&nbsp;ahí,&nbsp;todos&nbsp;los&nbsp;elementos&nbsp;deben&nbsp;ser&nbsp;del&nbsp;mismo&nbsp;tipo&nbsp;exacto.<br>
+&nbsp;<br>
+Contrato&nbsp;de&nbsp;orden&nbsp;natural:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Los&nbsp;elementos&nbsp;insertados&nbsp;deben&nbsp;mantener&nbsp;estable&nbsp;su&nbsp;criterio&nbsp;de&nbsp;orden<br>
+&nbsp;&nbsp;&nbsp;&nbsp;mientras&nbsp;permanecen&nbsp;dentro&nbsp;del&nbsp;conjunto.&nbsp;Esta&nbsp;condición&nbsp;es&nbsp;habitual&nbsp;en<br>
+&nbsp;&nbsp;&nbsp;&nbsp;estructuras&nbsp;ordenadas&nbsp;basadas&nbsp;en&nbsp;árboles&nbsp;de&nbsp;búsqueda:&nbsp;si&nbsp;un&nbsp;objeto<br>
+&nbsp;&nbsp;&nbsp;&nbsp;mutable&nbsp;cambia&nbsp;externamente&nbsp;los&nbsp;atributos&nbsp;usados&nbsp;por&nbsp;``__lt__``&nbsp;o<br>
+&nbsp;&nbsp;&nbsp;&nbsp;``__eq__``,&nbsp;el&nbsp;contenedor&nbsp;no&nbsp;puede&nbsp;reordenarlo&nbsp;automáticamente&nbsp;sin&nbsp;una<br>
+&nbsp;&nbsp;&nbsp;&nbsp;operación&nbsp;explícita&nbsp;de&nbsp;borrado&nbsp;e&nbsp;inserción.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="TreeSet-__bool__"><strong>__bool__</strong></a>(self) -&gt; 'bool'</dt></dl>
+
+<dl><dt><a name="TreeSet-__contains__"><strong>__contains__</strong></a>(self, item: 'Any') -&gt; 'bool'</dt></dl>
+
+<dl><dt><a name="TreeSet-__init__"><strong>__init__</strong></a>(self, collection: 'Iterable | None' = None) -&gt; 'None'</dt><dd><span class="code">Crea&nbsp;un&nbsp;``<a href="#TreeSet">TreeSet</a>``&nbsp;vacío&nbsp;o&nbsp;a&nbsp;partir&nbsp;de&nbsp;una&nbsp;colección&nbsp;inicial.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-__iter__"><strong>__iter__</strong></a>(self) -&gt; 'Iterator[Any]'</dt><dd><span class="code">#&nbsp;------------------------------------------------------------------<br>
+#&nbsp;Comportamiento&nbsp;pythonico&nbsp;complementario<br>
+#&nbsp;------------------------------------------------------------------</span></dd></dl>
+
+<dl><dt><a name="TreeSet-__len__"><strong>__len__</strong></a>(self) -&gt; 'int'</dt></dl>
+
+<dl><dt><a name="TreeSet-__repr__"><strong>__repr__</strong></a>(self) -&gt; 'str'</dt><dd><span class="code">Return&nbsp;repr(self).</span></dd></dl>
+
+<dl><dt><a name="TreeSet-add"><strong>add</strong></a>(self, e: 'Any') -&gt; 'bool'</dt><dd><span class="code">Añade&nbsp;``e``&nbsp;al&nbsp;conjunto&nbsp;si&nbsp;no&nbsp;estaba&nbsp;presente.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-addAll"><strong>addAll</strong></a>(self, c: 'Iterable') -&gt; 'bool'</dt><dd><span class="code">Añade&nbsp;todos&nbsp;los&nbsp;elementos&nbsp;de&nbsp;``c``.<br>
+&nbsp;<br>
+Primero&nbsp;se&nbsp;valida&nbsp;la&nbsp;colección&nbsp;completa&nbsp;y&nbsp;después&nbsp;se&nbsp;modifica&nbsp;el&nbsp;árbol.<br>
+De&nbsp;esta&nbsp;manera,&nbsp;si&nbsp;aparece&nbsp;un&nbsp;elemento&nbsp;inválido,&nbsp;la&nbsp;operación&nbsp;no&nbsp;deja&nbsp;el<br>
+conjunto&nbsp;parcialmente&nbsp;actualizado.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-ceiling"><strong>ceiling</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;menor&nbsp;elemento&nbsp;mayor&nbsp;o&nbsp;igual&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-clear"><strong>clear</strong></a>(self) -&gt; 'None'</dt><dd><span class="code">Elimina&nbsp;todos&nbsp;los&nbsp;elementos&nbsp;del&nbsp;conjunto.<br>
+&nbsp;<br>
+Se&nbsp;conserva&nbsp;el&nbsp;tipo&nbsp;ya&nbsp;fijado&nbsp;por&nbsp;coherencia&nbsp;con&nbsp;la&nbsp;política&nbsp;estricta&nbsp;de<br>
+tipos&nbsp;adoptada&nbsp;en&nbsp;esta&nbsp;implementación.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-clone"><strong>clone</strong></a>(self) -&gt; "'TreeSet'"</dt><dd><span class="code">Devuelve&nbsp;una&nbsp;copia&nbsp;superficial&nbsp;e&nbsp;independiente&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-contains"><strong>contains</strong></a>(self, o: 'Any') -&gt; 'bool'</dt><dd><span class="code">Devuelve&nbsp;``True``&nbsp;si&nbsp;el&nbsp;conjunto&nbsp;contiene&nbsp;``o``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-descendingIterator"><strong>descendingIterator</strong></a>(self) -&gt; 'Iterator[Any]'</dt><dd><span class="code">Devuelve&nbsp;un&nbsp;iterador&nbsp;sobre&nbsp;los&nbsp;elementos&nbsp;en&nbsp;orden&nbsp;descendente.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-first"><strong>first</strong></a>(self) -&gt; 'Any'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;primer&nbsp;elemento,&nbsp;es&nbsp;decir,&nbsp;el&nbsp;menor&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-floor"><strong>floor</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;mayor&nbsp;elemento&nbsp;menor&nbsp;o&nbsp;igual&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-higher"><strong>higher</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;menor&nbsp;elemento&nbsp;estrictamente&nbsp;mayor&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-isEmpty"><strong>isEmpty</strong></a>(self) -&gt; 'bool'</dt><dd><span class="code">Devuelve&nbsp;``True``&nbsp;si&nbsp;el&nbsp;conjunto&nbsp;está&nbsp;vacío.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-iterator"><strong>iterator</strong></a>(self) -&gt; 'Iterator[Any]'</dt><dd><span class="code">Devuelve&nbsp;un&nbsp;iterador&nbsp;sobre&nbsp;los&nbsp;elementos&nbsp;en&nbsp;orden&nbsp;ascendente.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-last"><strong>last</strong></a>(self) -&gt; 'Any'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;último&nbsp;elemento,&nbsp;es&nbsp;decir,&nbsp;el&nbsp;mayor&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-lower"><strong>lower</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;mayor&nbsp;elemento&nbsp;estrictamente&nbsp;menor&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-pollFirst"><strong>pollFirst</strong></a>(self) -&gt; 'Any | None'</dt><dd><span class="code">Recupera&nbsp;y&nbsp;elimina&nbsp;el&nbsp;primer&nbsp;elemento,&nbsp;o&nbsp;``None``&nbsp;si&nbsp;está&nbsp;vacío.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-pollLast"><strong>pollLast</strong></a>(self) -&gt; 'Any | None'</dt><dd><span class="code">Recupera&nbsp;y&nbsp;elimina&nbsp;el&nbsp;último&nbsp;elemento,&nbsp;o&nbsp;``None``&nbsp;si&nbsp;está&nbsp;vacío.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-remove"><strong>remove</strong></a>(self, o: 'Any') -&gt; 'bool'</dt><dd><span class="code">Elimina&nbsp;``o``&nbsp;si&nbsp;está&nbsp;presente&nbsp;y&nbsp;devuelve&nbsp;si&nbsp;el&nbsp;conjunto&nbsp;cambió.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-size"><strong>size</strong></a>(self) -&gt; 'int'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;número&nbsp;de&nbsp;elementos&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table>
+</body></html>

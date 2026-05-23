@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module treeset_impl.validation</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="treeset_impl.html" class="white">treeset_impl</a>.validation</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/mnt/data/pydoc_work/treeset_impl/validation.py">/mnt/data/pydoc_work/treeset_impl/validation.py</a></td></tr></table>
+    <p><span class="code">Validación&nbsp;de&nbsp;tipos,&nbsp;colecciones&nbsp;y&nbsp;comparaciones&nbsp;para&nbsp;``TreeSet``.<br>
+&nbsp;<br>
+El&nbsp;objetivo&nbsp;de&nbsp;este&nbsp;módulo&nbsp;es&nbsp;separar&nbsp;la&nbsp;lógica&nbsp;del&nbsp;AVL&nbsp;de&nbsp;las&nbsp;decisiones&nbsp;de<br>
+validación.&nbsp;Así&nbsp;la&nbsp;clase&nbsp;principal&nbsp;queda&nbsp;más&nbsp;centrada&nbsp;en&nbsp;la&nbsp;estructura&nbsp;de&nbsp;datos<br>
+y&nbsp;las&nbsp;reglas&nbsp;de&nbsp;entrada&nbsp;quedan&nbsp;documentadas&nbsp;en&nbsp;un&nbsp;único&nbsp;lugar.</span></p>
+<p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-compare_values"><strong>compare_values</strong></a>(a: 'Any', b: 'Any') -&gt; 'int'</dt><dd><span class="code">Compara&nbsp;dos&nbsp;valores&nbsp;mediante&nbsp;su&nbsp;orden&nbsp;natural.<br>
+&nbsp;<br>
+La&nbsp;comparación&nbsp;no&nbsp;se&nbsp;limita&nbsp;a&nbsp;asumir&nbsp;que&nbsp;``not&nbsp;(a&nbsp;&lt;&nbsp;b)``&nbsp;equivale&nbsp;siempre&nbsp;a<br>
+``a&nbsp;&gt;&nbsp;b``.&nbsp;También&nbsp;se&nbsp;comprueba&nbsp;``b&nbsp;&lt;&nbsp;a``&nbsp;para&nbsp;detectar&nbsp;objetos&nbsp;que&nbsp;definen<br>
+un&nbsp;``__lt__``&nbsp;incompleto&nbsp;o&nbsp;no&nbsp;establecen&nbsp;un&nbsp;orden&nbsp;total.&nbsp;Esta&nbsp;precaución&nbsp;es<br>
+importante&nbsp;en&nbsp;una&nbsp;estructura&nbsp;ordenada:&nbsp;si&nbsp;dos&nbsp;elementos&nbsp;distintos&nbsp;no&nbsp;pueden<br>
+ordenarse&nbsp;de&nbsp;forma&nbsp;inequívoca,&nbsp;no&nbsp;deben&nbsp;formar&nbsp;parte&nbsp;del&nbsp;``TreeSet``.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-1&nbsp;si&nbsp;``a&nbsp;&lt;&nbsp;b``;&nbsp;0&nbsp;si&nbsp;``a&nbsp;==&nbsp;b``;&nbsp;1&nbsp;si&nbsp;``a&nbsp;&gt;&nbsp;b``.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;TypeError:&nbsp;si&nbsp;los&nbsp;valores&nbsp;no&nbsp;permiten&nbsp;establecer&nbsp;un&nbsp;orden&nbsp;natural&nbsp;claro.</span></dd></dl>
+ <dl><dt><a name="-ensure_collection_is_sortable"><strong>ensure_collection_is_sortable</strong></a>(items: 'list[Any]') -&gt; 'None'</dt><dd><span class="code">Comprueba&nbsp;que&nbsp;una&nbsp;colección&nbsp;completa&nbsp;puede&nbsp;ordenarse&nbsp;de&nbsp;forma&nbsp;coherente.</span></dd></dl>
+ <dl><dt><a name="-ensure_comparable"><strong>ensure_comparable</strong></a>(value: 'Any') -&gt; 'None'</dt><dd><span class="code">Comprueba&nbsp;que&nbsp;un&nbsp;valor&nbsp;admite&nbsp;el&nbsp;orden&nbsp;natural&nbsp;necesario&nbsp;para&nbsp;TreeSet.</span></dd></dl>
+ <dl><dt><a name="-is_sequence_like"><strong>is_sequence_like</strong></a>(value: 'Any') -&gt; 'bool'</dt><dd><span class="code">Responde&nbsp;a&nbsp;la&nbsp;cuestión&nbsp;del&nbsp;enunciado&nbsp;sobre&nbsp;cómo&nbsp;detectar&nbsp;secuencias.</span></dd></dl>
+ <dl><dt><a name="-materialize_collection"><strong>materialize_collection</strong></a>(collection: 'Iterable') -&gt; 'list[Any]'</dt><dd><span class="code">Convierte&nbsp;una&nbsp;colección&nbsp;de&nbsp;entrada&nbsp;en&nbsp;lista&nbsp;de&nbsp;trabajo.<br>
+&nbsp;<br>
+En&nbsp;lugar&nbsp;de&nbsp;``Collection&lt;?&nbsp;extends&nbsp;E&gt;``&nbsp;de&nbsp;Java&nbsp;se&nbsp;aceptan&nbsp;iterables&nbsp;de<br>
+Python.&nbsp;Se&nbsp;rechazan&nbsp;cadenas,&nbsp;bytes&nbsp;y&nbsp;mappings&nbsp;para&nbsp;evitar&nbsp;interpretaciones<br>
+accidentales:&nbsp;una&nbsp;cadena&nbsp;se&nbsp;recorrería&nbsp;por&nbsp;caracteres&nbsp;y&nbsp;un&nbsp;``dict``&nbsp;por&nbsp;sus<br>
+claves,&nbsp;lo&nbsp;que&nbsp;no&nbsp;resulta&nbsp;claro&nbsp;en&nbsp;esta&nbsp;práctica.</span></dd></dl>
+ <dl><dt><a name="-sorted_unique"><strong>sorted_unique</strong></a>(items: 'list[Any]') -&gt; 'list[Any]'</dt><dd><span class="code">Ordena&nbsp;y&nbsp;elimina&nbsp;duplicados&nbsp;según&nbsp;el&nbsp;orden&nbsp;natural&nbsp;resultante.</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>TEXT_LIKE_TYPES</strong> = (&lt;class 'str'&gt;, &lt;class 'bytes'&gt;, &lt;class 'bytearray'&gt;)</td></tr></table>
+</body></html>

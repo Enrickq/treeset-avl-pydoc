@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentación técnica · TreeSet AVL</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <h1>Documentación técnica · TreeSet&lt;E&gt; implementado en Python</h1>
+    <p>Proyecto de Estructuras de Datos y Programación. Versión reducida de TreeSet&lt;E&gt; de Java implementada mediante árbol AVL, con pruebas unitarias en <em>unittest</em>.</p>
+    <div class="badges">
+      <span class="badge">Python</span>
+      <span class="badge">AVL</span>
+      <span class="badge">unittest</span>
+      <span class="badge ok">65 tests OK</span>
+      <span class="badge">pydoc</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Acceso rápido</h2>
+      <div class="grid">
+        <div class="module">
+          <strong>Clase principal</strong>
+          <a href="api/treeset_impl.treeset.html">treeset_impl.treeset</a>
+          <p class="small">Implementación principal de la clase TreeSet sobre árbol AVL.</p>
+        </div>
+        <div class="module">
+          <strong>Fachada pública</strong>
+          <a href="api/treeset.html">treeset</a>
+          <p class="small">Módulo de entrada para importar <code>TreeSet</code> desde la raíz del proyecto.</p>
+        </div>
+        <div class="module">
+          <strong>Validación</strong>
+          <a href="api/treeset_impl.validation.html">treeset_impl.validation</a>
+          <p class="small">Control de tipos, colecciones, secuencias y comparabilidad.</p>
+        </div>
+        <div class="module">
+          <strong>Pruebas</strong>
+          <a href="api/test_treeset.html">test_treeset</a>
+          <p class="small">Lanzador global de la batería de pruebas unitarias.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Resumen técnico</h2>
+      <table class="table">
+        <tr><th>Aspecto</th><th>Decisión adoptada</th></tr>
+        <tr><td>Estructura interna</td><td>Árbol AVL para mantener altura logarítmica.</td></tr>
+        <tr><td>Orden</td><td>Orden natural de los elementos, equivalente conceptual al TreeSet de Java.</td></tr>
+        <tr><td>Duplicados</td><td>No se admiten. <code>add</code> devuelve <code>False</code> si el elemento ya existe.</td></tr>
+        <tr><td>Tipos</td><td>El primer elemento fija el tipo exacto del conjunto. Las inserciones posteriores deben respetarlo.</td></tr>
+        <tr><td>Colecciones</td><td>Se aceptan iterables de Python y se rechazan cadenas, bytes y mappings para evitar ambigüedades.</td></tr>
+        <tr><td>Pruebas</td><td>Batería final de 65 tests con <code>unittest</code>, organizada por bloques de comportamiento.</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Módulos documentados</h2>
+      <div class="grid">
+        <div class="module"><strong>treeset</strong><a href="api/treeset.html">Ver documentación</a><p class="small">Fachada pública.</p></div>
+        <div class="module"><strong>treeset_impl</strong><a href="api/treeset_impl.html">Ver documentación</a><p class="small">Paquete de implementación.</p></div>
+        <div class="module"><strong>treeset_impl.treeset</strong><a href="api/treeset_impl.treeset.html">Ver documentación</a><p class="small">Clase principal TreeSet.</p></div>
+        <div class="module"><strong>treeset_impl.avl_node</strong><a href="api/treeset_impl.avl_node.html">Ver documentación</a><p class="small">Nodo interno del AVL.</p></div>
+        <div class="module"><strong>treeset_impl.exceptions</strong><a href="api/treeset_impl.exceptions.html">Ver documentación</a><p class="small">Excepción NoSuchElementError.</p></div>
+        <div class="module"><strong>treeset_impl.traversals</strong><a href="api/treeset_impl.traversals.html">Ver documentación</a><p class="small">Recorridos ascendente y descendente.</p></div>
+        <div class="module"><strong>treeset_impl.validation</strong><a href="api/treeset_impl.validation.html">Ver documentación</a><p class="small">Funciones auxiliares de validación.</p></div>
+        <div class="module"><strong>tests</strong><a href="api/tests.html">Ver documentación</a><p class="small">Paquete de pruebas.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Documentación de pruebas</h2>
+      <p>Además de los módulos de implementación, se incluye documentación generada de los módulos de prueba para facilitar la revisión de la cobertura.</p>
+      <div class="grid">
+        <div class="module"><strong>Constructor y tipos</strong><a href="api/tests.test_01_constructor_y_tipos.html">test_01</a></div>
+        <div class="module"><strong>add y addAll</strong><a href="api/tests.test_02_add_y_addall.html">test_02</a></div>
+        <div class="module"><strong>contains y consultas</strong><a href="api/tests.test_03_contains_y_consultas.html">test_03</a></div>
+        <div class="module"><strong>Extremos y navegación</strong><a href="api/tests.test_04_extremos_y_navegacion.html">test_04</a></div>
+        <div class="module"><strong>remove y poll</strong><a href="api/tests.test_05_remove_y_poll.html">test_05</a></div>
+        <div class="module"><strong>Iteradores y clone</strong><a href="api/tests.test_06_iteradores_y_clone.html">test_06</a></div>
+        <div class="module"><strong>Equilibrio AVL</strong><a href="api/tests.test_07_equilibrio_avl.html">test_07</a></div>
+        <div class="module"><strong>Objetos personalizados</strong><a href="api/tests.test_08_objetos_personalizados.html">test_08</a></div>
+        <div class="module"><strong>Regresión y validación</strong><a href="api/tests.test_09_regresion_validacion_y_repr.html">test_09</a></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Salida real de ejecución</h2>
+      <p>La siguiente salida corresponde a la ejecución de la batería completa de pruebas de la versión documentada.</p>
+      <pre>---------------------------------------------------------------------
+Ran 65 tests in 0.009s
+
+OK</pre>
+      <p><a href="salida_tests.txt">Ver salida completa de tests</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Material complementario</h2>
+      <ul>
+        <li><a href="PROMPTS_UTILIZADOS.txt">PROMPTS_UTILIZADOS.txt</a>: fichero con prompts documentados.</li>
+        <li><a href="COMO_PUBLICAR_GITHUB_PAGES.md">COMO_PUBLICAR_GITHUB_PAGES.md</a>: instrucciones breves para publicar esta documentación.</li>
+        <li><a href="README.md">README.md</a>: resumen del contenido de este paquete.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Documentación generada con pydoc a partir de los docstrings del proyecto TreeSet AVL.
+  </footer>
+</body>
+</html>

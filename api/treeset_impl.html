@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: package treeset_impl</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">treeset_impl</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/mnt/data/pydoc_work/treeset_impl/__init__.py">/mnt/data/pydoc_work/treeset_impl/__init__.py</a></td></tr></table>
+    <p><span class="code">API&nbsp;pública&nbsp;del&nbsp;paquete&nbsp;de&nbsp;implementación.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Package Contents</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="treeset_impl.avl_node.html">avl_node</a><br>
+<a href="treeset_impl.exceptions.html">exceptions</a><br>
+</td><td class="multicolumn"><a href="treeset_impl.traversals.html">traversals</a><br>
+<a href="treeset_impl.treeset.html">treeset</a><br>
+</td><td class="multicolumn"><a href="treeset_impl.validation.html">validation</a><br>
+</td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#LookupError">builtins.LookupError</a>(<a href="builtins.html#Exception">builtins.Exception</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="treeset_impl.exceptions.html#NoSuchElementError">treeset_impl.exceptions.NoSuchElementError</a>
+</dt></dl>
+</dd>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="treeset_impl.treeset.html#TreeSet">treeset_impl.treeset.TreeSet</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="NoSuchElementError">class <strong>NoSuchElementError</strong></a>(<a href="builtins.html#LookupError">builtins.LookupError</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Equivalente&nbsp;ligero&nbsp;a&nbsp;``NoSuchElementException``&nbsp;de&nbsp;Java.<br>
+&nbsp;<br>
+Se&nbsp;utiliza&nbsp;en&nbsp;``first``&nbsp;y&nbsp;``last``&nbsp;cuando&nbsp;se&nbsp;invocan&nbsp;sobre&nbsp;un&nbsp;conjunto&nbsp;vacío.<br>
+En&nbsp;``pollFirst``&nbsp;y&nbsp;``pollLast``&nbsp;se&nbsp;devuelve&nbsp;``None``,&nbsp;siguiendo&nbsp;el&nbsp;enunciado.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Method resolution order:</dt>
+<dd><a href="treeset_impl.exceptions.html#NoSuchElementError">NoSuchElementError</a></dd>
+<dd><a href="builtins.html#LookupError">builtins.LookupError</a></dd>
+<dd><a href="builtins.html#Exception">builtins.Exception</a></dd>
+<dd><a href="builtins.html#BaseException">builtins.BaseException</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+<hr>
+Methods inherited from <a href="builtins.html#LookupError">builtins.LookupError</a>:<br>
+<dl><dt><a name="NoSuchElementError-__init__"><strong>__init__</strong></a>(self, /, *args, **kwargs)</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<hr>
+Static methods inherited from <a href="builtins.html#LookupError">builtins.LookupError</a>:<br>
+<dl><dt><a name="NoSuchElementError-__new__"><strong>__new__</strong></a>(*args, **kwargs)<span class="grey"><span class="heading-text"> class method of <a href="builtins.html#LookupError">builtins.LookupError</a></span></span></dt><dd><span class="code">Create&nbsp;and&nbsp;return&nbsp;a&nbsp;new&nbsp;<a href="builtins.html#object">object</a>.&nbsp;&nbsp;See&nbsp;help(type)&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<hr>
+Methods inherited from <a href="builtins.html#BaseException">builtins.BaseException</a>:<br>
+<dl><dt><a name="NoSuchElementError-__getattribute__"><strong>__getattribute__</strong></a>(self, name, /)</dt><dd><span class="code">Return&nbsp;getattr(self,&nbsp;name).</span></dd></dl>
+
+<dl><dt><a name="NoSuchElementError-__reduce__"><strong>__reduce__</strong></a>(self, /)</dt><dd><span class="code">Helper&nbsp;for&nbsp;pickle.</span></dd></dl>
+
+<dl><dt><a name="NoSuchElementError-__repr__"><strong>__repr__</strong></a>(self, /)</dt><dd><span class="code">Return&nbsp;repr(self).</span></dd></dl>
+
+<dl><dt><a name="NoSuchElementError-__setstate__"><strong>__setstate__</strong></a>(self, object, /)</dt></dl>
+
+<dl><dt><a name="NoSuchElementError-__str__"><strong>__str__</strong></a>(self, /)</dt><dd><span class="code">Return&nbsp;str(self).</span></dd></dl>
+
+<dl><dt><a name="NoSuchElementError-add_note"><strong>add_note</strong></a>(self, object, /)</dt><dd><span class="code">Exception.<a href="#NoSuchElementError-add_note">add_note</a>(note)&nbsp;--<br>
+add&nbsp;a&nbsp;note&nbsp;to&nbsp;the&nbsp;exception</span></dd></dl>
+
+<dl><dt><a name="NoSuchElementError-with_traceback"><strong>with_traceback</strong></a>(self, object, /)</dt><dd><span class="code">Exception.<a href="#NoSuchElementError-with_traceback">with_traceback</a>(tb)&nbsp;--<br>
+set&nbsp;self.<strong>__traceback__</strong>&nbsp;to&nbsp;tb&nbsp;and&nbsp;return&nbsp;self.</span></dd></dl>
+
+<hr>
+Data descriptors inherited from <a href="builtins.html#BaseException">builtins.BaseException</a>:<br>
+<dl><dt><strong>__cause__</strong></dt>
+<dd><span class="code">exception&nbsp;cause</span></dd>
+</dl>
+<dl><dt><strong>__context__</strong></dt>
+<dd><span class="code">exception&nbsp;context</span></dd>
+</dl>
+<dl><dt><strong>__dict__</strong></dt>
+</dl>
+<dl><dt><strong>__suppress_context__</strong></dt>
+</dl>
+<dl><dt><strong>__traceback__</strong></dt>
+</dl>
+<dl><dt><strong>args</strong></dt>
+</dl>
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="TreeSet">class <strong>TreeSet</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#TreeSet">TreeSet</a>(collection:&nbsp;'Iterable&nbsp;|&nbsp;None'&nbsp;=&nbsp;None)&nbsp;-&amp;gt;&nbsp;'None'<br>
+&nbsp;<br>
+Versión&nbsp;reducida&nbsp;de&nbsp;``<a href="#TreeSet">TreeSet</a>&lt;E&gt;``&nbsp;implementada&nbsp;sobre&nbsp;AVL.<br>
+&nbsp;<br>
+Política&nbsp;de&nbsp;tipos&nbsp;adoptada:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;un&nbsp;árbol&nbsp;vacío&nbsp;todavía&nbsp;no&nbsp;tiene&nbsp;tipo&nbsp;fijado;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;el&nbsp;primer&nbsp;elemento&nbsp;insertado&nbsp;fija&nbsp;el&nbsp;tipo&nbsp;del&nbsp;conjunto;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;a&nbsp;partir&nbsp;de&nbsp;ahí,&nbsp;todos&nbsp;los&nbsp;elementos&nbsp;deben&nbsp;ser&nbsp;del&nbsp;mismo&nbsp;tipo&nbsp;exacto.<br>
+&nbsp;<br>
+Contrato&nbsp;de&nbsp;orden&nbsp;natural:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Los&nbsp;elementos&nbsp;insertados&nbsp;deben&nbsp;mantener&nbsp;estable&nbsp;su&nbsp;criterio&nbsp;de&nbsp;orden<br>
+&nbsp;&nbsp;&nbsp;&nbsp;mientras&nbsp;permanecen&nbsp;dentro&nbsp;del&nbsp;conjunto.&nbsp;Esta&nbsp;condición&nbsp;es&nbsp;habitual&nbsp;en<br>
+&nbsp;&nbsp;&nbsp;&nbsp;estructuras&nbsp;ordenadas&nbsp;basadas&nbsp;en&nbsp;árboles&nbsp;de&nbsp;búsqueda:&nbsp;si&nbsp;un&nbsp;objeto<br>
+&nbsp;&nbsp;&nbsp;&nbsp;mutable&nbsp;cambia&nbsp;externamente&nbsp;los&nbsp;atributos&nbsp;usados&nbsp;por&nbsp;``__lt__``&nbsp;o<br>
+&nbsp;&nbsp;&nbsp;&nbsp;``__eq__``,&nbsp;el&nbsp;contenedor&nbsp;no&nbsp;puede&nbsp;reordenarlo&nbsp;automáticamente&nbsp;sin&nbsp;una<br>
+&nbsp;&nbsp;&nbsp;&nbsp;operación&nbsp;explícita&nbsp;de&nbsp;borrado&nbsp;e&nbsp;inserción.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="TreeSet-__bool__"><strong>__bool__</strong></a>(self) -&gt; 'bool'</dt></dl>
+
+<dl><dt><a name="TreeSet-__contains__"><strong>__contains__</strong></a>(self, item: 'Any') -&gt; 'bool'</dt></dl>
+
+<dl><dt><a name="TreeSet-__init__"><strong>__init__</strong></a>(self, collection: 'Iterable | None' = None) -&gt; 'None'</dt><dd><span class="code">Crea&nbsp;un&nbsp;``<a href="#TreeSet">TreeSet</a>``&nbsp;vacío&nbsp;o&nbsp;a&nbsp;partir&nbsp;de&nbsp;una&nbsp;colección&nbsp;inicial.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-__iter__"><strong>__iter__</strong></a>(self) -&gt; 'Iterator[Any]'</dt><dd><span class="code">#&nbsp;------------------------------------------------------------------<br>
+#&nbsp;Comportamiento&nbsp;pythonico&nbsp;complementario<br>
+#&nbsp;------------------------------------------------------------------</span></dd></dl>
+
+<dl><dt><a name="TreeSet-__len__"><strong>__len__</strong></a>(self) -&gt; 'int'</dt></dl>
+
+<dl><dt><a name="TreeSet-__repr__"><strong>__repr__</strong></a>(self) -&gt; 'str'</dt><dd><span class="code">Return&nbsp;repr(self).</span></dd></dl>
+
+<dl><dt><a name="TreeSet-add"><strong>add</strong></a>(self, e: 'Any') -&gt; 'bool'</dt><dd><span class="code">Añade&nbsp;``e``&nbsp;al&nbsp;conjunto&nbsp;si&nbsp;no&nbsp;estaba&nbsp;presente.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-addAll"><strong>addAll</strong></a>(self, c: 'Iterable') -&gt; 'bool'</dt><dd><span class="code">Añade&nbsp;todos&nbsp;los&nbsp;elementos&nbsp;de&nbsp;``c``.<br>
+&nbsp;<br>
+Primero&nbsp;se&nbsp;valida&nbsp;la&nbsp;colección&nbsp;completa&nbsp;y&nbsp;después&nbsp;se&nbsp;modifica&nbsp;el&nbsp;árbol.<br>
+De&nbsp;esta&nbsp;manera,&nbsp;si&nbsp;aparece&nbsp;un&nbsp;elemento&nbsp;inválido,&nbsp;la&nbsp;operación&nbsp;no&nbsp;deja&nbsp;el<br>
+conjunto&nbsp;parcialmente&nbsp;actualizado.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-ceiling"><strong>ceiling</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;menor&nbsp;elemento&nbsp;mayor&nbsp;o&nbsp;igual&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-clear"><strong>clear</strong></a>(self) -&gt; 'None'</dt><dd><span class="code">Elimina&nbsp;todos&nbsp;los&nbsp;elementos&nbsp;del&nbsp;conjunto.<br>
+&nbsp;<br>
+Se&nbsp;conserva&nbsp;el&nbsp;tipo&nbsp;ya&nbsp;fijado&nbsp;por&nbsp;coherencia&nbsp;con&nbsp;la&nbsp;política&nbsp;estricta&nbsp;de<br>
+tipos&nbsp;adoptada&nbsp;en&nbsp;esta&nbsp;implementación.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-clone"><strong>clone</strong></a>(self) -&gt; "'TreeSet'"</dt><dd><span class="code">Devuelve&nbsp;una&nbsp;copia&nbsp;superficial&nbsp;e&nbsp;independiente&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-contains"><strong>contains</strong></a>(self, o: 'Any') -&gt; 'bool'</dt><dd><span class="code">Devuelve&nbsp;``True``&nbsp;si&nbsp;el&nbsp;conjunto&nbsp;contiene&nbsp;``o``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-descendingIterator"><strong>descendingIterator</strong></a>(self) -&gt; 'Iterator[Any]'</dt><dd><span class="code">Devuelve&nbsp;un&nbsp;iterador&nbsp;sobre&nbsp;los&nbsp;elementos&nbsp;en&nbsp;orden&nbsp;descendente.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-first"><strong>first</strong></a>(self) -&gt; 'Any'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;primer&nbsp;elemento,&nbsp;es&nbsp;decir,&nbsp;el&nbsp;menor&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-floor"><strong>floor</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;mayor&nbsp;elemento&nbsp;menor&nbsp;o&nbsp;igual&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-higher"><strong>higher</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;menor&nbsp;elemento&nbsp;estrictamente&nbsp;mayor&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-isEmpty"><strong>isEmpty</strong></a>(self) -&gt; 'bool'</dt><dd><span class="code">Devuelve&nbsp;``True``&nbsp;si&nbsp;el&nbsp;conjunto&nbsp;está&nbsp;vacío.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-iterator"><strong>iterator</strong></a>(self) -&gt; 'Iterator[Any]'</dt><dd><span class="code">Devuelve&nbsp;un&nbsp;iterador&nbsp;sobre&nbsp;los&nbsp;elementos&nbsp;en&nbsp;orden&nbsp;ascendente.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-last"><strong>last</strong></a>(self) -&gt; 'Any'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;último&nbsp;elemento,&nbsp;es&nbsp;decir,&nbsp;el&nbsp;mayor&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-lower"><strong>lower</strong></a>(self, e: 'Any') -&gt; 'Any | None'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;mayor&nbsp;elemento&nbsp;estrictamente&nbsp;menor&nbsp;que&nbsp;``e``.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-pollFirst"><strong>pollFirst</strong></a>(self) -&gt; 'Any | None'</dt><dd><span class="code">Recupera&nbsp;y&nbsp;elimina&nbsp;el&nbsp;primer&nbsp;elemento,&nbsp;o&nbsp;``None``&nbsp;si&nbsp;está&nbsp;vacío.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-pollLast"><strong>pollLast</strong></a>(self) -&gt; 'Any | None'</dt><dd><span class="code">Recupera&nbsp;y&nbsp;elimina&nbsp;el&nbsp;último&nbsp;elemento,&nbsp;o&nbsp;``None``&nbsp;si&nbsp;está&nbsp;vacío.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-remove"><strong>remove</strong></a>(self, o: 'Any') -&gt; 'bool'</dt><dd><span class="code">Elimina&nbsp;``o``&nbsp;si&nbsp;está&nbsp;presente&nbsp;y&nbsp;devuelve&nbsp;si&nbsp;el&nbsp;conjunto&nbsp;cambió.</span></dd></dl>
+
+<dl><dt><a name="TreeSet-size"><strong>size</strong></a>(self) -&gt; 'int'</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;número&nbsp;de&nbsp;elementos&nbsp;del&nbsp;conjunto.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>__all__</strong> = ['TreeSet', 'NoSuchElementError']</td></tr></table>
+</body></html>
